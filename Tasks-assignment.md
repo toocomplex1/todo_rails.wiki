@@ -18,9 +18,9 @@ Vimal Chaudhary
 
 ##Priority Order
 
-First priority is given to implement basic feature like create,update and then delete.
+First priority is given to implement basic feature like create,update and then delete
 
-Then to Sing-in and Sign-up Feature and then remaining features like Email reminders of tasks and Tasks need to be group by date
+Then to Sign-in and Sign-up Feature and then remaining features like Email reminders of tasks and Tasks need to be group by date
 
 
 
